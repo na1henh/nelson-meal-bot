@@ -1,8 +1,8 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-28",
  "place": "Nelson Court",
- "label": "Friday, November 27",
- "generated": "2026-11-27T19:59",
+ "label": "Saturday, November 28",
+ "generated": "2026-11-28T18:58",
  "targets": {
   "bmr": 1771,
   "tdee": 2746,
@@ -29,28 +29,6 @@
    },
    "items": [
     {
-     "id": "770123*3",
-     "name": "Strawberry Yogurt",
-     "station": "Salad Bar",
-     "servings": 2.0,
-     "serving": "3 OZW",
-     "portion": "6 oz (2 x 3 OZW)",
-     "tags": [
-      "M",
-      "VT"
-     ],
-     "dessert": false,
-     "kcal": 168.0,
-     "protein": 6.4,
-     "carbs": 32.0,
-     "fat": 1.6,
-     "fiber": 0.0,
-     "sodium": 112.0,
-     "sat_fat": 1.2,
-     "added_sugar": 20.8,
-     "produce_g": 0.0
-    },
-    {
      "id": "774124*2",
      "name": "Stacy's Pita Chips",
      "station": "Nutritional Information",
@@ -70,6 +48,29 @@
      "sodium": 1093.6,
      "sat_fat": 2.0,
      "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "774517*3",
+     "name": "Yoplait Yogurt",
+     "station": "Nutritional Information",
+     "servings": 2.0,
+     "serving": "3 OZW",
+     "portion": "6 oz (2 x 3 OZW)",
+     "tags": [
+      "NG",
+      "M",
+      "VT"
+     ],
+     "dessert": false,
+     "kcal": 160.0,
+     "protein": 7.4,
+     "carbs": 26.6,
+     "fat": 2.6,
+     "fiber": 0.0,
+     "sodium": 112.0,
+     "sat_fat": 1.6,
+     "added_sugar": 15.0,
      "produce_g": 0.0
     },
     {
@@ -95,26 +96,25 @@
      "produce_g": 0.0
     },
     {
-     "id": "774517*3",
-     "name": "Yoplait Yogurt",
-     "station": "Nutritional Information",
+     "id": "770123*3",
+     "name": "Strawberry Yogurt",
+     "station": "Salad Bar",
      "servings": 2.0,
      "serving": "3 OZW",
      "portion": "6 oz (2 x 3 OZW)",
      "tags": [
-      "NG",
       "M",
       "VT"
      ],
      "dessert": false,
-     "kcal": 160.0,
-     "protein": 7.4,
-     "carbs": 26.6,
-     "fat": 2.6,
+     "kcal": 168.0,
+     "protein": 6.4,
+     "carbs": 32.0,
+     "fat": 1.6,
      "fiber": 0.0,
      "sodium": 112.0,
-     "sat_fat": 1.6,
-     "added_sugar": 15.0,
+     "sat_fat": 1.2,
+     "added_sugar": 20.8,
      "produce_g": 0.0
     },
     {
@@ -182,6 +182,30 @@
      "sodium": 112.0,
      "sat_fat": 1.2,
      "added_sugar": 20.8,
+     "produce_g": 0.0
+    },
+    {
+     "id": "775579*3",
+     "name": "Vanilla Pudding",
+     "station": "Nutritional Information",
+     "servings": 1.0,
+     "serving": "3 OZW",
+     "portion": "3 oz",
+     "tags": [
+      "NG",
+      "M",
+      "S",
+      "VT"
+     ],
+     "dessert": true,
+     "kcal": 131.0,
+     "protein": 1.4,
+     "carbs": 17.9,
+     "fat": 6.2,
+     "fiber": 0.0,
+     "sodium": 123.7,
+     "sat_fat": 1.0,
+     "added_sugar": 9.6,
      "produce_g": 0.0
     },
     {
@@ -271,30 +295,6 @@
      "sodium": 112.0,
      "sat_fat": 1.2,
      "added_sugar": 26.4,
-     "produce_g": 0.0
-    },
-    {
-     "id": "775579*3",
-     "name": "Vanilla Pudding",
-     "station": "Nutritional Information",
-     "servings": 1.0,
-     "serving": "3 OZW",
-     "portion": "3 oz",
-     "tags": [
-      "NG",
-      "M",
-      "S",
-      "VT"
-     ],
-     "dessert": true,
-     "kcal": 131.0,
-     "protein": 1.4,
-     "carbs": 17.9,
-     "fat": 6.2,
-     "fiber": 0.0,
-     "sodium": 123.7,
-     "sat_fat": 1.0,
-     "added_sugar": 9.6,
      "produce_g": 0.0
     }
    ],
