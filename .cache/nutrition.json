@@ -5938,5 +5938,77 @@
 "sugar": 2.7,
 "added_sugar": 0.0,
 "protein": 0.9
+},
+"258480*4": {
+"serving": "4 OZW",
+"kcal": 251.0,
+"fat": 10.5,
+"sat_fat": 0.8,
+"sodium": 720.9,
+"carbs": 21.1,
+"fiber": 0.8,
+"sugar": 0.8,
+"added_sugar": 0.8,
+"protein": 18.6
+},
+"258462*6": {
+"serving": "6 OZW",
+"kcal": 272.0,
+"fat": 13.1,
+"sat_fat": 5.2,
+"sodium": 713.4,
+"carbs": 26.1,
+"fiber": 1.6,
+"sugar": 6.8,
+"added_sugar": 4.8,
+"protein": 12.3
+},
+"278028*4": {
+"serving": "4 OZW",
+"kcal": 116.0,
+"fat": 4.2,
+"sat_fat": 0.5,
+"sodium": 171.2,
+"carbs": 5.8,
+"fiber": 0.7,
+"sugar": 3.1,
+"added_sugar": 2.4,
+"protein": 12.7
+},
+"438067*3": {
+"serving": "3 OZW",
+"kcal": 66.0,
+"fat": 2.2,
+"sat_fat": 0.3,
+"sodium": 109.5,
+"carbs": 10.3,
+"fiber": 2.4,
+"sugar": 4.2,
+"added_sugar": 1.6,
+"protein": 2.3
+},
+"608393*1": {
+"serving": "1 EACH",
+"kcal": 370.0,
+"fat": 13.2,
+"sat_fat": 3.6,
+"sodium": 206.0,
+"carbs": 60.0,
+"fiber": 0.6,
+"sugar": 50.9,
+"added_sugar": 49.6,
+"protein": 2.4
+},
+"618047*1": {
+"serving": "1 SLICE",
+"kcal": 72.0,
+"fat": 4.4,
+"sat_fat": 1.8,
+"sodium": 60.8,
+"carbs": 7.2,
+"fiber": 0.2,
+"sugar": 5.2,
+"added_sugar": 4.6,
+"protein": 1.1
 }
 }
