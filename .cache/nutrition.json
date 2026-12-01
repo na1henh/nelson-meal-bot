@@ -6010,5 +6010,113 @@
 "sugar": 5.2,
 "added_sugar": 4.6,
 "protein": 1.1
+},
+"257339*9": {
+"serving": "9 OZW",
+"kcal": 298.0,
+"fat": 20.5,
+"sat_fat": 10.9,
+"sodium": 1466.7,
+"carbs": 20.9,
+"fiber": 5.5,
+"sugar": 3.5,
+"added_sugar": 0.0,
+"protein": 12.3
+},
+"277378*4": {
+"serving": "4 OZW",
+"kcal": 55.0,
+"fat": 3.0,
+"sat_fat": 0.0,
+"sodium": 584.7,
+"carbs": 1.9,
+"fiber": 0.1,
+"sugar": 0.9,
+"added_sugar": 0.3,
+"protein": 9.5
+},
+"278472*6": {
+"serving": "6 OZW",
+"kcal": 309.0,
+"fat": 16.6,
+"sat_fat": 4.5,
+"sodium": 460.8,
+"carbs": 23.0,
+"fiber": 0.9,
+"sugar": 4.1,
+"added_sugar": 0.0,
+"protein": 16.6
+},
+"218100*2+3/4": {
+"serving": "2 3/4 OZW",
+"kcal": 299.0,
+"fat": 20.6,
+"sat_fat": 6.6,
+"sodium": 620.8,
+"carbs": 17.1,
+"fiber": 0.0,
+"sugar": 1.1,
+"added_sugar": 0.0,
+"protein": 11.8
+},
+"278202*3": {
+"serving": "3 OZW",
+"kcal": 419.0,
+"fat": 39.6,
+"sat_fat": 9.6,
+"sodium": 96.0,
+"carbs": 0.0,
+"fiber": 0.0,
+"sugar": 0.0,
+"added_sugar": 0.0,
+"protein": 15.9
+},
+"408160*3": {
+"serving": "3 OZW",
+"kcal": 97.0,
+"fat": 1.4,
+"sat_fat": 0.2,
+"sodium": 380.4,
+"carbs": 19.1,
+"fiber": 0.5,
+"sugar": 0.5,
+"added_sugar": 0.0,
+"protein": 2.7
+},
+"258400*6": {
+"serving": "6 OZW",
+"kcal": 208.0,
+"fat": 15.1,
+"sat_fat": 1.2,
+"sodium": 1092.9,
+"carbs": 15.4,
+"fiber": 2.5,
+"sugar": 8.1,
+"added_sugar": 4.7,
+"protein": 2.9
+},
+"258639*4": {
+"serving": "4 OZW",
+"kcal": 40.0,
+"fat": 1.5,
+"sat_fat": 0.2,
+"sodium": 256.6,
+"carbs": 6.4,
+"fiber": 2.2,
+"sugar": 3.4,
+"added_sugar": 0.0,
+"protein": 1.4
+},
+"258015*4": {
+"serving": "4 OZW",
+"kcal": 147.0,
+"fat": 5.5,
+"sat_fat": 1.7,
+"sodium": 440.7,
+"carbs": 19.6,
+"fiber": 1.8,
+"sugar": 1.3,
+"added_sugar": 0.0,
+"protein": 5.5
 }
 }
