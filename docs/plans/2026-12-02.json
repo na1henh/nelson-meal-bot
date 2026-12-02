@@ -1,0 +1,450 @@
+{
+ "date": "2026-12-02",
+ "place": "Nelson Court",
+ "label": "Wednesday, December 2",
+ "generated": "2026-12-02T09:05",
+ "targets": {
+  "bmr": 1771,
+  "tdee": 2746,
+  "kcal": 3246,
+  "protein": 153,
+  "carbs": 439,
+  "fat": 97,
+  "fiber": 45,
+  "fat_floor": 72,
+  "produce_g": 600,
+  "kcal_adjust": 250,
+  "sodium": 2300,
+  "sat_fat": 36,
+  "added_sugar": 81
+ },
+ "meals": [
+  {
+   "meal": "lunch",
+   "place": "Nelson Court",
+   "served": true,
+   "target": {
+    "kcal": 1515,
+    "protein": 71
+   },
+   "items": [
+    {
+     "id": "257649*3",
+     "name": "Cranberry Quinoa",
+     "station": "Salad Bar",
+     "servings": 3.0,
+     "serving": "3 OZW",
+     "portion": "9 oz (3 x 3 OZW)",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 435.0,
+     "protein": 11.7,
+     "carbs": 73.5,
+     "fat": 9.3,
+     "fiber": 7.8,
+     "sodium": 291.3,
+     "sat_fat": 0.6,
+     "added_sugar": 12.9,
+     "produce_g": 255.2
+    },
+    {
+     "id": "407312*6",
+     "name": "Bowtie Noodles",
+     "station": "Kalamata Leaf",
+     "servings": 2.0,
+     "serving": "6 OZW",
+     "portion": "12 oz (2 x 6 OZW)",
+     "tags": [
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 394.0,
+     "protein": 9.6,
+     "carbs": 58.2,
+     "fat": 15.0,
+     "fiber": 2.8,
+     "sodium": 0.0,
+     "sat_fat": 1.0,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "277820*3",
+     "name": "Pulled Chicken",
+     "station": "Smoke N Flames",
+     "servings": 2.0,
+     "serving": "3 OZW",
+     "portion": "6 oz (2 x 3 OZW)",
+     "tags": [
+      "NG"
+     ],
+     "dessert": false,
+     "kcal": 170.0,
+     "protein": 40.2,
+     "carbs": 1.6,
+     "fat": 1.6,
+     "fiber": 0.0,
+     "sodium": 85.0,
+     "sat_fat": 0.0,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "258146*1",
+     "name": "Artichoke Pizza",
+     "station": "Kalamata Leaf",
+     "servings": 1.0,
+     "serving": "1 SLICE",
+     "portion": "1 slice",
+     "tags": [
+      "M",
+      "VT"
+     ],
+     "dessert": false,
+     "kcal": 156.0,
+     "protein": 7.8,
+     "carbs": 23.7,
+     "fat": 3.1,
+     "fiber": 1.8,
+     "sodium": 310.0,
+     "sat_fat": 1.5,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "257505*3",
+     "name": "Hummus",
+     "station": "Salad Bar",
+     "servings": 1.0,
+     "serving": "3 OZW",
+     "portion": "3 oz",
+     "tags": [
+      "NG",
+      "SS",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 286.0,
+     "protein": 7.0,
+     "carbs": 22.1,
+     "fat": 20.8,
+     "fiber": 6.0,
+     "sodium": 379.2,
+     "sat_fat": 2.1,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "438091*1",
+     "name": "Carrot Sticks",
+     "station": "Salad Bar",
+     "servings": 3.0,
+     "serving": "1 OZW",
+     "portion": "3 oz (3 x 1 OZW)",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 33.0,
+     "protein": 0.6,
+     "carbs": 8.1,
+     "fat": 0.3,
+     "fiber": 2.4,
+     "sodium": 53.4,
+     "sat_fat": 0.0,
+     "added_sugar": 0.0,
+     "produce_g": 85.1
+    },
+    {
+     "id": "438010*1",
+     "name": "Cauliflower Florets",
+     "station": "Salad Bar",
+     "servings": 3.0,
+     "serving": "1 OZW",
+     "portion": "3 oz (3 x 1 OZW)",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 21.0,
+     "protein": 1.5,
+     "carbs": 4.2,
+     "fat": 0.3,
+     "fiber": 1.8,
+     "sodium": 24.9,
+     "sat_fat": 0.0,
+     "added_sugar": 0.0,
+     "produce_g": 85.1
+    }
+   ],
+   "totals": {
+    "kcal": 1495.0,
+    "protein": 78.4,
+    "carbs": 191.4,
+    "fat": 50.4,
+    "fiber": 22.6,
+    "sodium": 1143.8,
+    "sat_fat": 5.2,
+    "added_sugar": 12.9,
+    "produce_g": 425.3
+   },
+   "backups": [
+    {
+     "name": "Marinated Chicken Breast",
+     "station": "Smoke N Flames",
+     "serving": "4 OZW",
+     "kcal": 162.0,
+     "protein": 25.3
+    },
+    {
+     "name": "Verde Chicken",
+     "station": "Salad Bar",
+     "serving": "4 OZW",
+     "kcal": 118.0,
+     "protein": 23.6
+    },
+    {
+     "name": "Deli Turkey",
+     "station": "Salad Bar",
+     "serving": "3 OZW",
+     "kcal": 90.0,
+     "protein": 18.0
+    }
+   ]
+  },
+  {
+   "meal": "dinner",
+   "place": "Nelson Court",
+   "served": true,
+   "target": {
+    "kcal": 1731,
+    "protein": 82
+   },
+   "items": [
+    {
+     "id": "438034*1/4",
+     "name": "Leaf Lettuce",
+     "station": "Salad Bar",
+     "servings": 3.0,
+     "serving": "1/4 OZW",
+     "portion": "0.75 oz (3 x 1/4 OZW)",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 3.0,
+     "protein": 0.3,
+     "carbs": 0.6,
+     "fat": 0.0,
+     "fiber": 0.3,
+     "sodium": 4.8,
+     "sat_fat": 0.0,
+     "added_sugar": 0.0,
+     "produce_g": 21.3
+    },
+    {
+     "id": "618041*1",
+     "name": "Gingerbread  Person Cookies",
+     "station": "Nothing But Desserts",
+     "servings": 1.0,
+     "serving": "1 EACH",
+     "portion": "1 piece",
+     "tags": [
+      "E",
+      "S",
+      "VT"
+     ],
+     "dessert": true,
+     "kcal": 76.0,
+     "protein": 0.8,
+     "carbs": 10.4,
+     "fat": 3.2,
+     "fiber": 0.4,
+     "sodium": 22.3,
+     "sat_fat": 0.8,
+     "added_sugar": 5.1,
+     "produce_g": 0.0
+    },
+    {
+     "id": "258445*4",
+     "name": "Vegan Tofurky Roast",
+     "station": "Oucooking",
+     "servings": 2.0,
+     "serving": "4 OZW",
+     "portion": "8 oz (2 x 4 OZW)",
+     "tags": [
+      "S",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 482.0,
+     "protein": 53.4,
+     "carbs": 33.8,
+     "fat": 15.6,
+     "fiber": 9.2,
+     "sodium": 1039.8,
+     "sat_fat": 1.6,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "407308*6",
+     "name": "Penne Noodles",
+     "station": "Kalamata Leaf",
+     "servings": 2.0,
+     "serving": "6 OZW",
+     "portion": "12 oz (2 x 6 OZW)",
+     "tags": [
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 632.0,
+     "protein": 17.8,
+     "carbs": 107.0,
+     "fat": 14.0,
+     "fiber": 5.0,
+     "sodium": 0.0,
+     "sat_fat": 0.8,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "257649*3",
+     "name": "Cranberry Quinoa",
+     "station": "Salad Bar",
+     "servings": 3.0,
+     "serving": "3 OZW",
+     "portion": "9 oz (3 x 3 OZW)",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 435.0,
+     "protein": 11.7,
+     "carbs": 73.5,
+     "fat": 9.3,
+     "fiber": 7.8,
+     "sodium": 291.3,
+     "sat_fat": 0.6,
+     "added_sugar": 12.9,
+     "produce_g": 255.2
+    },
+    {
+     "id": "438173*3",
+     "name": "Roasted Corn",
+     "station": "Oucooking",
+     "servings": 1.0,
+     "serving": "3 OZW",
+     "portion": "3 oz",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 109.0,
+     "protein": 2.8,
+     "carbs": 16.7,
+     "fat": 5.0,
+     "fiber": 2.8,
+     "sodium": 69.0,
+     "sat_fat": 0.6,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "438002*1/2",
+     "name": "Matchstick Carrots",
+     "station": "Salad Bar",
+     "servings": 3.0,
+     "serving": "1/2 OZW",
+     "portion": "1.5 oz (3 x 1/2 OZW)",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 18.0,
+     "protein": 0.3,
+     "carbs": 4.2,
+     "fat": 0.0,
+     "fiber": 1.2,
+     "sodium": 27.9,
+     "sat_fat": 0.0,
+     "added_sugar": 0.0,
+     "produce_g": 42.5
+    }
+   ],
+   "totals": {
+    "kcal": 1755.0,
+    "protein": 87.1,
+    "carbs": 246.2,
+    "fat": 47.1,
+    "fiber": 26.7,
+    "sodium": 1455.1,
+    "sat_fat": 4.4,
+    "added_sugar": 18.0,
+    "produce_g": 318.9
+   },
+   "backups": [
+    {
+     "name": "Marinated Chicken Breast",
+     "station": "Smoke N Flames",
+     "serving": "4 OZW",
+     "kcal": 162.0,
+     "protein": 25.3
+    },
+    {
+     "name": "Verde Chicken",
+     "station": "Salad Bar",
+     "serving": "4 OZW",
+     "kcal": 118.0,
+     "protein": 23.6
+    },
+    {
+     "name": "Deli Turkey",
+     "station": "Salad Bar",
+     "serving": "3 OZW",
+     "kcal": 90.0,
+     "protein": 18.0
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "kcal": 3250.0,
+  "protein": 165.5,
+  "carbs": 437.6,
+  "fat": 97.5,
+  "fiber": 49.3,
+  "sodium": 2598.9,
+  "sat_fat": 9.6,
+  "added_sugar": 30.9,
+  "produce_g": 744.2
+ },
+ "notes": [
+  "Calories set +250 kcal by hand in tuning.json (weight trending down while eating the full plan; review after 2 weeks of morning weigh-ins).",
+  "No fish in today's plan. Aim for 2 non-fried fish meals a week (salmon is ideal).",
+  "Sodium runs high (dining-hall food usually does): drink extra water and skip added sauces/dressings.",
+  "Portions are by weight (OZW = oz by weight): 4 oz of meat is about the size of your palm; 1 cup of rice/pasta is about a fist.",
+  "Lift consistently and aim for 7-9 h of sleep - the surplus only turns into muscle with training."
+ ],
+ "missing": []
+}
