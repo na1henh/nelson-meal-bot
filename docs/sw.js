@@ -1,7 +1,7 @@
 // Offline support for the installed app. Every request goes to the network first, so a new
 // plan shows as soon as it is published; the last copy is kept and shown when offline.
-const CACHE = "meal-plan-v1";
-const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
+const CACHE = "meal-plan-v2";
+const SHELL = ["./", "index.html", "manifest.webmanifest", "icons/icon-v2-192.png", "icons/icon-v2-512.png", "icons/maskable-v2-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

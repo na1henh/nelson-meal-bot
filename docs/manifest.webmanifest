@@ -1,7 +1,7 @@
 {
  "name": "Nelson Meal Plan",
  "short_name": "Meal Plan",
- "description": "Daily dining-hall meal plan, check-ins and progress.",
+ "description": "Today's dining-hall meals with portions, calories and protein. Tick foods off as you eat, check in, and track your progress.",
  "id": "./",
  "start_url": "./",
  "scope": "./",
@@ -9,14 +9,20 @@
  "orientation": "portrait",
  "background_color": "#16191e",
  "theme_color": "#16191e",
+ "categories": ["food", "health", "fitness"],
  "icons": [
-  {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-  {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-  {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  {"src": "icons/icon-v2-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+  {"src": "icons/icon-v2-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "icons/maskable-v2-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+  {"src": "icons/maskable-v2-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ],
+ "screenshots": [
+  {"src": "screenshots/meals.jpg", "sizes": "1080x1920", "type": "image/jpeg", "form_factor": "narrow", "label": "Today's lunch, by station"},
+  {"src": "screenshots/today.jpg", "sizes": "1080x1920", "type": "image/jpeg", "form_factor": "narrow", "label": "Daily check-in and calorie target"}
  ],
  "shortcuts": [
-  {"name": "Today", "url": "./#today", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
-  {"name": "Progress", "url": "./#progress", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
-  {"name": "Week", "url": "./#week", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  {"name": "Today", "url": "./#today", "icons": [{"src": "icons/icon-v2-192.png", "sizes": "192x192"}]},
+  {"name": "Progress", "url": "./#progress", "icons": [{"src": "icons/icon-v2-192.png", "sizes": "192x192"}]},
+  {"name": "Week", "url": "./#week", "icons": [{"src": "icons/icon-v2-192.png", "sizes": "192x192"}]}
  ]
 }
