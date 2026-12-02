@@ -70,6 +70,13 @@ that finds today's plan already published does nothing.
 3. If the test answers 401 or 403, the token is wrong, expired, or lacks Actions: Read and write.
    404 means the URL has a typo or the token can't see this repository.
 
+## Install it as an app (Android)
+
+Open the website in Chrome, then menu (three dots) > **Install app** (or **Add to Home screen** >
+Install). It opens full screen from its own icon and shows the last plan when you're offline.
+Ticks, check-ins and weigh-ins carry over, because the app shares the site's storage in Chrome.
+If an ad or DNS blocker (e.g. NextDNS) is on, allow `na1henh.github.io` there.
+
 ## Tracking on the website (Today, Progress, Week)
 
 - **Today:** a quick check-in (lifting today? session length, morning weight, steps if far from 10k).
