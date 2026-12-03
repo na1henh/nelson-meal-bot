@@ -151,6 +151,10 @@ The OU menu site is slow and unreliable: one page can take anywhere from 10 seco
 | `no_meat_substitutes` | leaves out tofu, Tofurky, veggie/bean/garden burgers, vegan "chicken"/sausage/nuggets, and vegetarian dishes acting as the main protein; vegetarian sides (veggie pizza, bean soup, quinoa) stay (default on) |
 | `plate_stations` | stations that serve a plate (an entree with its vegetable side) instead of separate items, with a pattern for what you can take there on its own. Kalamata Leaf is built in: noodles, sauces, pizza, soup and breadsticks on their own; anything else is an entree, and its vegetables are only planned on the same plate. Example: `{"Noodled": "noodles\\b\|sauce\\b"}` |
 
+Each meal gets at most one item from a food family (carrots, greens, broccoli, pasta, bread, pizza,
+chicken, beef and so on), so no carrot sticks + matchstick carrots or ziti + penne. A family already
+planned at lunch is avoided at dinner when another option fits the targets about as well.
+
 Salad greens (lettuce, romaine, spinach, arugula, salad blends) are capped at about 4 oz per meal,
 so the vegetable target is met mostly with cooked vegetables.
 

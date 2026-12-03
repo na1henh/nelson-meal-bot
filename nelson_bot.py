@@ -322,6 +322,39 @@ MEAT_SUB = RX(r"vegan|vegetarian|vgtrn|\bveg\b|veggie|tofu|tofurky|plant[- ]?bas
 SUBSTITUTE = RX(r"tofu|tofurky|seitan|tempeh|plant[- ]?based|quorn|impossible|beyond|kickin|meatless|"
                 r"(?:veggie|garden|bean|jackfruit|vegan|vegetarian|vgtrn)\b.*\b(?:burgers?|patt(?:y|ies)|nuggets?|"
                 r"chicken|fish|wings|sausage|chorizo|sloppy|roast)")
+# Food families: a meal gets at most one item from each (no carrot sticks + matchstick carrots,
+# no ziti + penne), and a family already planned at lunch is avoided at dinner when possible.
+# First match wins, so mixed dishes go by their main part ("Garlic Beef with Broccoli" is beef).
+FAMILIES = [
+    ("pizza", r"pizza"), ("chicken", r"chicken"), ("beef", r"beef|steak|burger|meatball|meatloaf|prime rib|tri-tip|brisket"),
+    ("pork", r"pork|\bham\b|bacon|sausage|bratwurst|carnitas|chorizo|hot dog|ribs?\b|salami|pepperoni"),
+    ("turkey", r"turkey"), ("fish", r"salmon|tuna|\bcod\b|tilapia|pollock|shrimp|fish|rockfish|mahi|catfish"),
+    ("pasta", r"noodle|penne|ziti|rotini|spaghetti|bowtie|linguin|fettuccine|rigatoni|fusilli|farfalle|macaroni|"
+              r"pasta|tortellini|ravioli|lasagna|manicotti|shells|orzo|lo mein|\bmac\b"),
+    ("rice", r"\brice\b|risotto|pilaf"), ("potato", r"potato|fries|tots\b|hash ?brown"),
+    ("bread", r"bread|naan|pita\b|\bbuns?\b|toast|\brolls?\b|bagel|tortilla|biscuit|croissant|wrap\b"),
+    ("quinoa", r"quinoa"), ("hummus", r"hummus"),
+    ("egg", r"\beggs?\b|omelet"), ("yogurt", r"yogurt"), ("granola", r"granola"), ("chips", r"\bchips?\b"),
+    ("cheese", r"cheddar|mozzarella|provolone|swiss|feta|parmesan|\bcheese\b(?!.*(?:pizza|burger))"),
+    ("soup", r"soup|chili\b"), ("salad mix", r"pasta salad|potato salad|coleslaw|slaw\b"),
+    ("carrot", r"carrot"), ("greens", r"lettuce|romaine|spinach|arugula|spring mix|greens|immunity blend|kale"),
+    ("broccoli", r"broccoli"), ("cauliflower", r"cauliflower"), ("celery", r"celery"), ("cucumber", r"cucumber"),
+    ("tomato", r"tomato"), ("peppers/onions", r"\bpeppers?\b|onions?"), ("green beans", r"green beans?"),
+    ("squash", r"zucchini|squash"), ("corn", r"\bcorn\b"), ("peas", r"\bpeas\b"), ("mushroom", r"mushroom"),
+    ("brussels sprouts", r"brussel"), ("beans", r"\bbeans?\b|chickpea|lentil"), ("mixed veg", r"vegetables|veggies|blend\b|medley|primavera"),
+    ("fruit", r"apple|banana|orange|berr|melon|\bgrapes?\b(?! tomato)|pineapple|peach|\bpears?\b|mango|kiwi|cantaloupe"),
+]
+FAMILIES = [(f, RX(rx)) for f, rx in FAMILIES]
+
+
+def food_family(name):
+    head = main_name(name)
+    for f, rx in FAMILIES:
+        if rx.search(head):
+            return f
+    return None
+
+
 LEAFY = RX(r"lettuce|romaine|spinach|arugula|spring mix|mixed greens|\bkale\b|immunity blend")
 LEAFY_MAX_G = 113.0  # at most ~4 oz of salad greens per meal; the rest of the veg comes from cooked sides
 
@@ -410,6 +443,8 @@ def classify(it, profile):
     else:
         it["max_serv"] = 3.0 if (it["favorite"] and it["protein_src"]) else 2.0
 
+    fam = food_family(name)
+    it["fams"] = {fam} if fam else set()
     it["whole"] = bool(re.search(r"\b(?:EACH|PIECE|SANDW)\b", n["serving"], re.I))  # no half burgers
     it["allowed"] = name_allowed(it, profile)
     if it["allowed"] and profile.get("no_meat_substitutes") and it["meat_sub"] and it["protein_src"] \
@@ -461,6 +496,9 @@ def meal_cost(sel, by_key, T, used_today):
         return 1e9
     if T.get("_need_meat") and not any(by_key[k].get("meat") for k in sel):
         return 1e9
+    fams = [f for k in sel for f in by_key[k]["fams"]]
+    if len(fams) != len(set(fams)):
+        return 1e9  # two items from the same food family in one meal
     sq = lambda x: x * x
     c = 40 * sq((t["kcal"] - T["kcal"]) / T["kcal"])
     dp = (t["protein"] - T["protein"]) / T["protein"]
@@ -487,7 +525,9 @@ def meal_cost(sel, by_key, T, used_today):
         c += 1.5
     c += 0.05 * len(sel) + 0.25 * max(0, len(sel) - 4)
     c += 0.4 * max(0, len({it["station"] for it in items}) - 2)
-    c += 0.6 * sum(1 for k in sel if set(k.split("+")) & used_today and not by_key[k]["favorite"])
+    # Already eaten earlier today: the same item, or another item from the same family.
+    c += 0.6 * sum(1 for k in sel if not by_key[k]["favorite"]
+                   and (set(k.split("+")) & used_today or {"fam:" + f for f in by_key[k]["fams"]} & used_today))
     return c
 
 
@@ -593,6 +633,7 @@ def make_plates(cands):
                 n = {f: e["n"][f] + v["n"][f] for f in NUTRS}
                 n["serving"] = "1 plate"
                 plate = {**e, "key": e["key"] + "+" + v["key"], "name": f"{e['name']} + {v['name']}", "n": n,
+                         "fams": e["fams"] | v["fams"],
                          "parts": [e, v], "veg": False, "fruit": False, "leafy_g": 0.0, "max_serv": 2.0,
                          "pen": e["pen"] + v["pen"], "favorite": e["favorite"] or v["favorite"],
                          "protein_src": n["protein"] >= 12 and n["protein"] * 4 >= 0.25 * max(n["kcal"], 1)}
@@ -1085,7 +1126,7 @@ def main():
         mt["_dessert"] = bool(profile.get("allow_dessert") and profile.get("desserts_per_day", 1) > 0
                               and m == served[-1])
         sel, by_key = plan_meal(menus[m], mt, used_today, rng)
-        used_today |= set(sel)
+        used_today |= set(sel) | {"fam:" + f for k in sel for f in by_key[k]["fams"]}
         backups = []
         if by_key:
             backups = sorted((i for i in by_key.values() if i["protein_src"] and not set(i["key"].split("+")) & set(sel)
