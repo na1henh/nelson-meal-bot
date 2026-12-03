@@ -147,6 +147,8 @@ The OU menu site is slow and unreliable: one page can take anywhere from 10 seco
 | `location` / `locations_by_weekday` | which dining hall to plan for, using OU's names from ohio.edu/food/menus. Default is `NELSON COURT`. A weekday can name one hall for the whole day or one per meal: Tuesday lunch is set to `THE DISTRICT ON WEST GREEN` (the hall in Boyd), with dinner at Nelson. `--location "..."` overrides every meal for one run |
 | `favorites` | words for foods you like (e.g. `"chicken"`, `"penne"`, `"pizza"`): favored, can appear at both lunch and dinner, and up to 3 portions of a favorite protein |
 | `allow_dessert` / `desserts_per_day` | adds one full dessert to your last meal of the day |
+| `require_meat` | every meal gets a meat or fish main: chicken, beef, turkey, pork, steak, fish and so on (default on) |
+| `no_meat_substitutes` | leaves out tofu, Tofurky, veggie/bean/garden burgers, vegan "chicken"/sausage/nuggets, and vegetarian dishes acting as the main protein; vegetarian sides (veggie pizza, bean soup, quinoa) stay (default on) |
 | `plate_stations` | stations that serve a plate (an entree with its vegetable side) instead of separate items, with a pattern for what you can take there on its own. Kalamata Leaf is built in: noodles, sauces, pizza, soup and breadsticks on their own; anything else is an entree, and its vegetables are only planned on the same plate. Example: `{"Noodled": "noodles\\b\|sauce\\b"}` |
 
 Salad greens (lettuce, romaine, spinach, arugula, salad blends) are capped at about 4 oz per meal,

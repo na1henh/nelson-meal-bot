@@ -91,6 +91,8 @@ DEFAULT_PROFILE = {
     "location": "NELSON COURT",   # default dining hall (name as on ohio.edu/food/menus)
     "locations_by_weekday": {},   # e.g. {"tuesday": {"lunch": "THE DISTRICT ON WEST GREEN"}}
     "allow_dessert": False,
+    "require_meat": True,       # every meal gets a meat or fish main (chicken, beef, turkey, pork, fish)
+    "no_meat_substitutes": True,  # leave out tofu, Tofurky, veggie/black-bean burgers and other meat stand-ins
     "desserts_per_day": 1,      # used when allow_dessert is true (planned at the last meal)
 }
 
@@ -311,6 +313,15 @@ TOPPING = RX(r"sauce|gravy|salsa|hummus|guacamole|cheese sauce|queso")
 FRIED = RX(r"fried|fries|breaded|crispy|tots\b|tempura|nugget|tender|wings|fritter|onion ring|corn dog|spring roll|egg roll|hash brown")
 PROCESSED = RX(r"salami|sausage|pepperoni|hot dog|bacon|\bham\b|cheddarwurst|bratwurst|bologna|kielbasa|chorizo|\bfranks?\b")
 FISH = RX(r"salmon|tuna|trout|cod\b|tilapia|pollock|shrimp|mahi|catfish")
+MEAT = RX(r"chicken|beef|turkey|pork|steak|\bham\b|brisket|meatball|meatloaf|burger|sausage|bratwurst|carnitas|"
+         r"barbacoa|bacon|lamb|prime rib|\bribs?\b|gyro|shawarma|shwarma|carne|pastrami|sirloin|chorizo|kielbasa|hot dog|"
+         r"salmon|tuna|\bcod\b|tilapia|pollock|shrimp|fish|mahi|catfish|\bwings?\b")
+MEAT_SUB = RX(r"vegan|vegetarian|vgtrn|\bveg\b|veggie|tofu|tofurky|plant[- ]?based|impossible|beyond|black bean|"
+              r"seitan|tempeh|meatless|kickin nugget|garden burger|falafel|quorn")
+# Meat stand-ins to leave out entirely (vegetarian sides like veggie pizza or bean soup stay).
+SUBSTITUTE = RX(r"tofu|tofurky|seitan|tempeh|plant[- ]?based|quorn|impossible|beyond|kickin|meatless|"
+                r"(?:veggie|garden|bean|jackfruit|vegan|vegetarian|vgtrn)\b.*\b(?:burgers?|patt(?:y|ies)|nuggets?|"
+                r"chicken|fish|wings|sausage|chorizo|sloppy|roast)")
 LEAFY = RX(r"lettuce|romaine|spinach|arugula|spring mix|mixed greens|\bkale\b|immunity blend")
 LEAFY_MAX_G = 113.0  # at most ~4 oz of salad greens per meal; the rest of the veg comes from cooked sides
 
@@ -319,7 +330,8 @@ LEAFY_MAX_G = 113.0  # at most ~4 oz of salad greens per meal; the rest of the v
 # is an entree or a vegetable side, and a side is only planned on a plate with an entree.
 # The profile can add stations or change these with "plate_stations": {"Station Name": "pattern"}.
 PLATE_STATIONS = {
-    "kalamata leaf": r"\b(?:noodles?|penne|ziti|rotini|spaghetti|bowtie|linguine|fettuccine)\b|sauce\b|alfredo$|"
+    "kalamata leaf": r"\b(?:noodles?|penne|ziti|rotini|spaghetti|bowtie|linguine|linguini|fettuccine|rigatoni|fusilli|farfalle|"
+                     r"angel hair)\b|sauce\b|alfredo$|"
                      r"pizza|soup|breadsticks?|texas toast",
 }
 
@@ -355,6 +367,8 @@ def classify(it, profile):
     it["protein_src"] = n["protein"] >= 12 and n["protein"] * 4 >= 0.25 * max(kcal, 1)
     it["carb_base"] = n["carbs"] >= 20 and not it["dessert"] and not it["topping"]
     it["fried"] = bool(FRIED.search(name))
+    it["meat_sub"] = bool(MEAT_SUB.search(name))
+    it["meat"] = it["protein_src"] and bool(MEAT.search(name)) and not it["meat_sub"]
     it["processed"] = bool(PROCESSED.search(name))
     it["fish"] = bool(FISH.search(name)) and not it["fried"]
     it["n"] = {**n, "produce_g": produce_grams(n["serving"]) if (it["veg"] or it["fruit"]) else 0.0}
@@ -396,7 +410,11 @@ def classify(it, profile):
     else:
         it["max_serv"] = 3.0 if (it["favorite"] and it["protein_src"]) else 2.0
 
+    it["whole"] = bool(re.search(r"\b(?:EACH|PIECE|SANDW)\b", n["serving"], re.I))  # no half burgers
     it["allowed"] = name_allowed(it, profile)
+    if it["allowed"] and profile.get("no_meat_substitutes") and it["meat_sub"] and it["protein_src"] \
+            and not (profile.get("vegetarian") or profile.get("vegan")):
+        it["allowed"] = False  # a vegetarian dish acting as the main protein
 
 
 def name_allowed(it, profile):
@@ -410,6 +428,9 @@ def name_allowed(it, profile):
     if set(profile.get("avoid_allergens", [])) & tags:
         return False
     if any(k.lower() in name.lower() for k in profile.get("avoid_keywords", [])):
+        return False
+    if profile.get("no_meat_substitutes") and SUBSTITUTE.search(head) and not profile.get("vegetarian") \
+            and not profile.get("vegan"):
         return False
     if profile.get("vegan"):
         return "VN" in tags
@@ -437,6 +458,8 @@ def meal_cost(sel, by_key, T, used_today):
         return 1e9
     t = totals(sel, by_key)
     if sum(by_key[k]["leafy_g"] * s for k, s in sel.items()) > LEAFY_MAX_G + 1:
+        return 1e9
+    if T.get("_need_meat") and not any(by_key[k].get("meat") for k in sel):
         return 1e9
     sq = lambda x: x * x
     c = 40 * sq((t["kcal"] - T["kcal"]) / T["kcal"])
@@ -481,7 +504,7 @@ def local_search(start, cands, by_key, T, used_today):
                 ns = cur + d
                 if ns < 0 or ns > it["max_serv"] or ns == cur:
                     continue
-                if (it["dessert"] or it.get("parts")) and ns != int(ns):
+                if (it["dessert"] or it.get("parts") or it.get("whole")) and ns != int(ns):
                     continue  # a dessert or a plate comes whole, not half
                 trial = dict(sel)
                 if ns == 0:
@@ -498,7 +521,7 @@ def local_search(start, cands, by_key, T, used_today):
                     continue
                 trial = dict(sel)
                 s = min(trial.pop(k), it["max_serv"])
-                if it["dessert"] or it.get("parts"):
+                if it["dessert"] or it.get("parts") or it.get("whole"):
                     s = max(1.0, float(int(s)))
                 trial[it["key"]] = s
                 c = meal_cost(trial, by_key, T, used_today)
@@ -522,8 +545,10 @@ def plan_meal(items, T, used_today, rng):
     cands = make_plates(cands)
     if not cands:
         return {}, None
+    T = {**T, "_need_meat": T.get("_require_meat") and any(i.get("meat") for i in cands)}
     by_key = {it["key"]: it for it in cands}
-    prots = sorted((i for i in cands if i["protein_src"]), key=protein_rank, reverse=True)[:6]
+    prots = sorted((i for i in cands if i["protein_src"] and (i.get("meat") or not T["_need_meat"])),
+                   key=protein_rank, reverse=True)[:6]
     carbs = sorted((i for i in cands if i["carb_base"]), key=lambda i: i["n"]["fiber"] * 0.2 - i["pen"], reverse=True)[:4]
     produce = sorted((i for i in cands if i["veg"] or i["fruit"]), key=lambda i: i["n"]["fiber"] - i["pen"], reverse=True)[:3]
     starts = []
@@ -1028,7 +1053,10 @@ def main():
         extra.insert(0, f"Calories set {tune['kcal_adjust']:+d} kcal by hand in tuning.json{why}.")
     if step:
         extra.insert(0, f"Calories changed {step:+d} kcal today based on your 2-week weight trend.")
-    served = [m for m in meals if menus[m]]
+    # A meal counts as served only if some station other than the condiment/label list has a
+    # protein main. Over breaks OU posts only dressings and sauces, which is not a meal.
+    served = [m for m in meals if any(it.get("n") and it.get("protein_src") and it.get("allowed")
+                                      and "nutritional info" not in it["station"].lower() for it in menus[m])]
     # Each meal gets its share of the day. If Nelson isn't serving one of the meals you
     # normally eat there, its share moves to the other planned meals. Meals left out with
     # --meals keep their share (you're eating somewhere else).
@@ -1052,6 +1080,7 @@ def main():
         frac = split[m] / total_split
         mt = {k: (v * frac if k in SCALED else v) for k, v in T.items()}
         mt["_dessert_max"] = profile.get("dessert_max_kcal", 300)
+        mt["_require_meat"] = bool(profile.get("require_meat")) and not (profile.get("vegetarian") or profile.get("vegan"))
         # Desserts (if allowed) go in the day's last meal, up to desserts_per_day.
         mt["_dessert"] = bool(profile.get("allow_dessert") and profile.get("desserts_per_day", 1) > 0
                               and m == served[-1])
@@ -1059,7 +1088,8 @@ def main():
         used_today |= set(sel)
         backups = []
         if by_key:
-            backups = sorted((i for i in by_key.values() if i["protein_src"] and not set(i["key"].split("+")) & set(sel)),
+            backups = sorted((i for i in by_key.values() if i["protein_src"] and not set(i["key"].split("+")) & set(sel)
+                              and (i.get("meat") or not mt["_require_meat"])),
                              key=protein_rank, reverse=True)[:3]
         plans[m] = (sel, by_key, mt, backups)
 
