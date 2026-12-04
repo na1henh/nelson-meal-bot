@@ -1,8 +1,8 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "place": "Nelson Court",
- "label": "Thursday, December 3",
- "generated": "2026-12-03T15:53",
+ "label": "Friday, December 4",
+ "generated": "2026-12-04T17:54",
  "targets": {
   "bmr": 1771,
   "tdee": 2746,
@@ -29,6 +29,79 @@
    },
    "items": [
     {
+     "id": "267870*4",
+     "name": "Pulled Chicken Adobo",
+     "station": "Smoke N Flames",
+     "servings": 2.0,
+     "serving": "4 OZW",
+     "portion": "8 oz (2 x 4 OZW)",
+     "tags": [
+      "M",
+      "S"
+     ],
+     "dessert": false,
+     "kcal": 280.0,
+     "protein": 33.6,
+     "carbs": 3.6,
+     "fat": 14.6,
+     "fiber": 0.4,
+     "sodium": 559.6,
+     "sat_fat": 3.2,
+     "added_sugar": 0.4,
+     "produce_g": 0.0
+    },
+    {
+     "id": "407336*6",
+     "name": "Macaroni Shell Pasta",
+     "station": "Kalamata Leaf",
+     "servings": 2.0,
+     "serving": "6 OZW",
+     "portion": "12 oz (2 x 6 OZW)",
+     "tags": [
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "plate": [
+      "Capri Blend Vegetables"
+     ],
+     "kcal": 748.0,
+     "protein": 17.6,
+     "carbs": 106.2,
+     "fat": 28.0,
+     "fiber": 5.0,
+     "sodium": 12.6,
+     "sat_fat": 1.8,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "438194*3",
+     "name": "Capri Blend Vegetables",
+     "station": "Kalamata Leaf",
+     "servings": 2.0,
+     "serving": "3 OZW",
+     "portion": "6 oz (2 x 3 OZW)",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "plate": [
+      "Macaroni Shell Pasta"
+     ],
+     "kcal": 48.0,
+     "protein": 2.0,
+     "carbs": 7.8,
+     "fat": 0.0,
+     "fiber": 2.0,
+     "sodium": 40.2,
+     "sat_fat": 0.0,
+     "added_sugar": 0.0,
+     "produce_g": 170.1
+    },
+    {
      "id": "438037*4",
      "name": "Romaine Lettuce",
      "station": "Salad Bar",
@@ -52,71 +125,50 @@
      "produce_g": 113.4
     },
     {
-     "id": "407310*6",
-     "name": "Rotini Noodles",
+     "id": "258703*1",
+     "name": "Cheese Pizza",
      "station": "Kalamata Leaf",
-     "servings": 2.0,
-     "serving": "6 OZW",
-     "portion": "12 oz (2 x 6 OZW)",
+     "servings": 0.5,
+     "serving": "1 SLICE",
+     "portion": "0.5 slice (0.5 x 1 SLICE)",
      "tags": [
-      "VT",
-      "VN"
+      "M",
+      "S",
+      "VT"
      ],
      "dessert": false,
-     "kcal": 632.0,
-     "protein": 17.8,
-     "carbs": 107.0,
-     "fat": 14.0,
-     "fiber": 2.6,
-     "sodium": 0.0,
-     "sat_fat": 0.8,
-     "added_sugar": 0.0,
-     "produce_g": 0.0
-    },
-    {
-     "id": "257505*3",
-     "name": "Hummus",
-     "station": "Salad Bar",
-     "servings": 1.0,
-     "serving": "3 OZW",
-     "portion": "3 oz",
-     "tags": [
-      "NG",
-      "SS",
-      "VT",
-      "VN"
-     ],
-     "dessert": false,
-     "kcal": 286.0,
-     "protein": 7.0,
-     "carbs": 22.1,
-     "fat": 20.8,
-     "fiber": 6.0,
-     "sodium": 379.2,
+     "kcal": 136.5,
+     "protein": 7.2,
+     "carbs": 17.1,
+     "fat": 4.0,
+     "fiber": 1.2,
+     "sodium": 272.8,
      "sat_fat": 2.1,
      "added_sugar": 0.0,
      "produce_g": 0.0
     },
     {
-     "id": "278002*4",
-     "name": "Marinated Chicken Breast",
-     "station": "Smoke N Flames",
-     "servings": 1.5,
-     "serving": "4 OZW",
-     "portion": "6 oz (1.5 x 4 OZW)",
+     "id": "497692*3",
+     "name": "Apple & Cranberry Quinoa Salad",
+     "station": "Salad Bar",
+     "servings": 3.0,
+     "serving": "3 OZW",
+     "portion": "9 oz (3 x 3 OZW)",
      "tags": [
-      "NG"
+      "NG",
+      "VT",
+      "VN"
      ],
      "dessert": false,
-     "kcal": 243.0,
-     "protein": 38.0,
-     "carbs": 1.5,
-     "fat": 10.5,
-     "fiber": 0.0,
-     "sodium": 558.3,
-     "sat_fat": 1.4,
-     "added_sugar": 0.0,
-     "produce_g": 0.0
+     "kcal": 333.0,
+     "protein": 7.2,
+     "carbs": 59.1,
+     "fat": 6.9,
+     "fiber": 5.4,
+     "sodium": 17.7,
+     "sat_fat": 0.6,
+     "added_sugar": 18.9,
+     "produce_g": 255.2
     },
     {
      "id": "438091*1",
@@ -140,6 +192,168 @@
      "sat_fat": 0.0,
      "added_sugar": 0.0,
      "produce_g": 85.1
+    }
+   ],
+   "totals": {
+    "kcal": 1597.5,
+    "protein": 69.6,
+    "carbs": 205.5,
+    "fat": 54.1,
+    "fiber": 18.8,
+    "sodium": 965.4,
+    "sat_fat": 7.8,
+    "added_sugar": 19.3,
+    "produce_g": 623.7
+   },
+   "backups": [
+    {
+     "name": "Marinated Chicken Breast",
+     "station": "Smoke N Flames",
+     "serving": "4 OZW",
+     "kcal": 162.0,
+     "protein": 25.3
+    },
+    {
+     "name": "Verde Chicken",
+     "station": "Salad Bar",
+     "serving": "4 OZW",
+     "kcal": 118.0,
+     "protein": 23.6
+    },
+    {
+     "name": "Deli Turkey",
+     "station": "Salad Bar",
+     "serving": "3 OZW",
+     "kcal": 90.0,
+     "protein": 18.0
+    }
+   ]
+  },
+  {
+   "meal": "dinner",
+   "place": "Nelson Court",
+   "served": true,
+   "target": {
+    "kcal": 1731,
+    "protein": 82
+   },
+   "items": [
+    {
+     "id": "278002*4",
+     "name": "Marinated Chicken Breast",
+     "station": "Smoke N Flames",
+     "servings": 1.0,
+     "serving": "4 OZW",
+     "portion": "4 oz",
+     "tags": [
+      "NG"
+     ],
+     "dessert": false,
+     "kcal": 162.0,
+     "protein": 25.3,
+     "carbs": 1.0,
+     "fat": 7.0,
+     "fiber": 0.0,
+     "sodium": 372.2,
+     "sat_fat": 0.9,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "407717*6",
+     "name": "Rigatoni Pasta",
+     "station": "Kalamata Leaf",
+     "servings": 2.0,
+     "serving": "6 OZW",
+     "portion": "12 oz (2 x 6 OZW)",
+     "tags": [
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 568.0,
+     "protein": 19.0,
+     "carbs": 113.6,
+     "fat": 2.8,
+     "fiber": 5.4,
+     "sodium": 0.0,
+     "sat_fat": 0.0,
+     "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "238120*4",
+     "name": "Baked Tilapia w/ SD Tomato Tapanade",
+     "station": "Kalamata Leaf",
+     "servings": 1.0,
+     "serving": "4 OZW",
+     "portion": "4 oz",
+     "tags": [
+      "NG",
+      "F"
+     ],
+     "dessert": false,
+     "plate": [
+      "Broccoli with Lemon"
+     ],
+     "kcal": 293.0,
+     "protein": 25.3,
+     "carbs": 2.6,
+     "fat": 22.2,
+     "fiber": 0.3,
+     "sodium": 691.7,
+     "sat_fat": 3.5,
+     "added_sugar": 0.5,
+     "produce_g": 0.0
+    },
+    {
+     "id": "438064*3",
+     "name": "Broccoli with Lemon",
+     "station": "Kalamata Leaf",
+     "servings": 1.0,
+     "serving": "3 OZW",
+     "portion": "3 oz",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "plate": [
+      "Baked Tilapia w/ SD Tomato Tapanade"
+     ],
+     "kcal": 54.0,
+     "protein": 2.2,
+     "carbs": 4.6,
+     "fat": 3.6,
+     "fiber": 1.7,
+     "sodium": 217.9,
+     "sat_fat": 0.5,
+     "added_sugar": 0.2,
+     "produce_g": 85.1
+    },
+    {
+     "id": "497692*3",
+     "name": "Apple & Cranberry Quinoa Salad",
+     "station": "Salad Bar",
+     "servings": 3.0,
+     "serving": "3 OZW",
+     "portion": "9 oz (3 x 3 OZW)",
+     "tags": [
+      "NG",
+      "VT",
+      "VN"
+     ],
+     "dessert": false,
+     "kcal": 333.0,
+     "protein": 7.2,
+     "carbs": 59.1,
+     "fat": 6.9,
+     "fiber": 5.4,
+     "sodium": 17.7,
+     "sat_fat": 0.6,
+     "added_sugar": 18.9,
+     "produce_g": 255.2
     },
     {
      "id": "771456*1",
@@ -161,6 +375,30 @@
      "sodium": 141.8,
      "sat_fat": 0.4,
      "added_sugar": 0.0,
+     "produce_g": 0.0
+    },
+    {
+     "id": "775474*3",
+     "name": "Chocolate Pudding",
+     "station": "Nutritional Information",
+     "servings": 1.0,
+     "serving": "3 OZW",
+     "portion": "3 oz",
+     "tags": [
+      "NG",
+      "M",
+      "S",
+      "VT"
+     ],
+     "dessert": true,
+     "kcal": 82.0,
+     "protein": 0.7,
+     "carbs": 15.8,
+     "fat": 2.1,
+     "fiber": 2.8,
+     "sodium": 130.6,
+     "sat_fat": 0.3,
+     "added_sugar": 11.0,
      "produce_g": 0.0
     },
     {
@@ -188,15 +426,15 @@
     }
    ],
    "totals": {
-    "kcal": 1452.0,
-    "protein": 71.0,
-    "carbs": 192.0,
-    "fat": 49.0,
-    "fiber": 19.0,
-    "sodium": 1166.7,
-    "sat_fat": 4.7,
-    "added_sugar": 0.0,
-    "produce_g": 283.5
+    "kcal": 1731.0,
+    "protein": 86.0,
+    "carbs": 246.3,
+    "fat": 47.7,
+    "fiber": 21.2,
+    "sodium": 1596.8,
+    "sat_fat": 6.2,
+    "added_sugar": 30.6,
+    "produce_g": 425.3
    },
    "backups": [
     {
@@ -214,239 +452,28 @@
      "protein": 18.0
     },
     {
-     "name": "Honey Sesame Beef & Vegetables",
-     "station": "Bamboo Bowl",
-     "serving": "4 OZW",
-     "kcal": 236.0,
-     "protein": 16.0
-    }
-   ]
-  },
-  {
-   "meal": "dinner",
-   "place": "Nelson Court",
-   "served": true,
-   "target": {
-    "kcal": 1731,
-    "protein": 82
-   },
-   "items": [
-    {
-     "id": "407336*6",
-     "name": "Macaroni Shell Pasta",
-     "station": "Kalamata Leaf",
-     "servings": 2.0,
-     "serving": "6 OZW",
-     "portion": "12 oz (2 x 6 OZW)",
-     "tags": [
-      "VT",
-      "VN"
-     ],
-     "dessert": false,
-     "plate": [
-      "Almandine Green Beans"
-     ],
-     "kcal": 748.0,
-     "protein": 17.6,
-     "carbs": 106.2,
-     "fat": 28.0,
-     "fiber": 5.0,
-     "sodium": 12.6,
-     "sat_fat": 1.8,
-     "added_sugar": 0.0,
-     "produce_g": 0.0
-    },
-    {
-     "id": "428133*3",
-     "name": "Almandine Green Beans",
-     "station": "Kalamata Leaf",
-     "servings": 2.0,
-     "serving": "3 OZW",
-     "portion": "6 oz (2 x 3 OZW)",
-     "tags": [
-      "NG",
-      "TN",
-      "VT",
-      "VN"
-     ],
-     "dessert": false,
-     "plate": [
-      "Macaroni Shell Pasta"
-     ],
-     "kcal": 90.0,
-     "protein": 3.8,
-     "carbs": 11.6,
-     "fat": 4.6,
-     "fiber": 4.8,
-     "sodium": 369.8,
-     "sat_fat": 0.4,
-     "added_sugar": 0.0,
-     "produce_g": 170.1
-    },
-    {
-     "id": "278002*4",
-     "name": "Marinated Chicken Breast",
+     "name": "Cheese Burger",
      "station": "Smoke N Flames",
-     "servings": 1.0,
-     "serving": "4 OZW",
-     "portion": "4 oz",
-     "tags": [
-      "NG"
-     ],
-     "dessert": false,
-     "kcal": 162.0,
-     "protein": 25.3,
-     "carbs": 1.0,
-     "fat": 7.0,
-     "fiber": 0.0,
-     "sodium": 372.2,
-     "sat_fat": 0.9,
-     "added_sugar": 0.0,
-     "produce_g": 0.0
-    },
-    {
-     "id": "438094*4",
-     "name": "Roasted Broccoli",
-     "station": "Oucooking",
-     "servings": 2.0,
-     "serving": "4 OZW",
-     "portion": "8 oz (2 x 4 OZW)",
-     "tags": [
-      "NG",
-      "VT",
-      "VN"
-     ],
-     "dessert": false,
-     "kcal": 122.0,
-     "protein": 5.8,
-     "carbs": 11.6,
-     "fat": 7.4,
-     "fiber": 4.4,
-     "sodium": 342.8,
-     "sat_fat": 1.0,
-     "added_sugar": 0.0,
-     "produce_g": 226.8
-    },
-    {
-     "id": "775474*3",
-     "name": "Chocolate Pudding",
-     "station": "Nutritional Information",
-     "servings": 1.0,
-     "serving": "3 OZW",
-     "portion": "3 oz",
-     "tags": [
-      "NG",
-      "M",
-      "S",
-      "VT"
-     ],
-     "dessert": true,
-     "kcal": 82.0,
-     "protein": 0.7,
-     "carbs": 15.8,
-     "fat": 2.1,
-     "fiber": 2.8,
-     "sodium": 130.6,
-     "sat_fat": 0.3,
-     "added_sugar": 11.0,
-     "produce_g": 0.0
-    },
-    {
-     "id": "408212*3",
-     "name": "Sushi Rice",
-     "station": "Bamboo Bowl",
-     "servings": 2.0,
-     "serving": "3 OZW",
-     "portion": "6 oz (2 x 3 OZW)",
-     "tags": [
-      "NG",
-      "VT",
-      "VN"
-     ],
-     "dessert": false,
-     "kcal": 202.0,
-     "protein": 3.8,
-     "carbs": 44.2,
-     "fat": 0.0,
-     "fiber": 0.0,
-     "sodium": 4.6,
-     "sat_fat": 0.0,
-     "added_sugar": 0.0,
-     "produce_g": 0.0
-    },
-    {
-     "id": "268069*4",
-     "name": "Sweet and Sour Stir Fry Pork",
-     "station": "Bamboo Bowl",
-     "servings": 2.0,
-     "serving": "4 OZW",
-     "portion": "8 oz (2 x 4 OZW)",
-     "tags": [
-      "NG",
-      "S"
-     ],
-     "dessert": false,
-     "kcal": 314.0,
-     "protein": 23.2,
-     "carbs": 13.8,
-     "fat": 18.4,
-     "fiber": 2.4,
-     "sodium": 140.2,
-     "sat_fat": 4.8,
-     "added_sugar": 3.6,
-     "produce_g": 0.0
-    }
-   ],
-   "totals": {
-    "kcal": 1720.0,
-    "protein": 80.2,
-    "carbs": 204.2,
-    "fat": 67.5,
-    "fiber": 19.4,
-    "sodium": 1372.8,
-    "sat_fat": 9.2,
-    "added_sugar": 14.6,
-    "produce_g": 396.9
-   },
-   "backups": [
-    {
-     "name": "Verde Chicken",
-     "station": "Salad Bar",
-     "serving": "4 OZW",
-     "kcal": 118.0,
-     "protein": 23.6
-    },
-    {
-     "name": "Deli Turkey",
-     "station": "Salad Bar",
-     "serving": "3 OZW",
-     "kcal": 90.0,
-     "protein": 18.0
-    },
-    {
-     "name": "Hot Italian Chicken Sausage",
-     "station": "Smoke N Flames",
-     "serving": "4 OZW",
-     "kcal": 151.0,
-     "protein": 22.1
+     "serving": "1 EACH",
+     "kcal": 213.0,
+     "protein": 14.3
     }
    ]
   }
  ],
  "totals": {
-  "kcal": 3172.0,
-  "protein": 151.2,
-  "carbs": 396.2,
-  "fat": 116.5,
-  "fiber": 38.4,
-  "sodium": 2539.5,
-  "sat_fat": 13.8,
-  "added_sugar": 14.6,
-  "produce_g": 680.4
+  "kcal": 3328.5,
+  "protein": 155.6,
+  "carbs": 451.8,
+  "fat": 101.8,
+  "fiber": 40.0,
+  "sodium": 2562.2,
+  "sat_fat": 13.9,
+  "added_sugar": 49.9,
+  "produce_g": 1049.0
  },
  "notes": [
   "Calories set +250 kcal by hand in tuning.json (weight trending down while eating the full plan; review after 2 weeks of morning weigh-ins).",
-  "No fish in today's plan. Aim for 2 non-fried fish meals a week (salmon is ideal).",
   "Sodium runs high (dining-hall food usually does): drink extra water and skip added sauces/dressings.",
   "Fiber is under target - add another plate of salad-bar veg or a piece of fruit.",
   "Portions are by weight (OZW = oz by weight): 4 oz of meat is about the size of your palm; 1 cup of rice/pasta is about a fist.",
